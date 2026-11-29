@@ -83,7 +83,7 @@
    },
    {
     "id": "sherwin-cellar-scraps-nv-lot-20",
-    "n": 5
+    "n": 4
    },
    {
     "id": "hall-ranch-reserve-cabernet-2021",
@@ -717,21 +717,16 @@
    "color": "red",
    "tags": [],
    "category": "Steak Saturday",
-   "onHand": 5,
+   "onHand": 4,
    "locations": [
     "UP"
    ],
    "window": "Now-2029",
    "peak": null,
-   "jakeScore": null,
-   "jakeNote": "The next lot of a repeat favorite. Lot 19 never let me down, so I stocked up on this one.",
+   "jakeScore": "93-95",
+   "jakeNote": "Excellent. Smooth but firm, and I'm a big fan of this lot. Kept building in the glass.",
    "flag": null,
-   "otherScores": [
-    {
-     "vintage": "NV (Lot 19)",
-     "score": "92-94"
-    }
-   ],
+   "otherScores": [],
    "image": "images/web/sherwin-cellar-scraps.webp",
    "imageSource": "https://www.vivino.com/en/sherwin-family-vineyards-cellar-scraps-platinum-reserve/w/5937987",
    "blend": "Cabernet Sauvignon, Petite Sirah, Cabernet Franc and Merlot from Spring Mountain and Calistoga; mostly 2023 with some 2022",
@@ -1738,7 +1733,7 @@
    "peak": "2031-2037",
    "jakeScore": null,
    "jakeNote": null,
-   "flag": null,
+   "flag": "Cellaring for peak, not open yet.",
    "otherScores": [],
    "image": "images/web/neal-family-vineyards-neal-family-howell-mountain-estate-cab.webp",
    "imageSource": "https://merchantofwine.com/products/neal-family-vineyards-cabernet-sauvignon-howell-mountain-napa-valley-california-2019",
@@ -2082,8 +2077,8 @@
    ],
    "window": "2026-2034",
    "peak": "2028-2032",
-   "jakeScore": null,
-   "jakeNote": "Cab Franc is where I am branching out, and Spring Mountain fruit should give this one real structure. Not opened yet.",
+   "jakeScore": "90-92",
+   "jakeNote": "Opened young on a Steak Saturday and it started a little tight, then opened up and kept getting better through the night. Good Spring Mountain bones that need a couple more years.",
    "flag": null,
    "otherScores": [],
    "image": null,

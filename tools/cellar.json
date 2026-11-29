@@ -194,17 +194,22 @@
    "vintages": {
     "NV (Lot 20)": {
      "location": "UP",
-     "onHand": 5,
+     "onHand": 4,
      "category": "Steak Saturday",
      "window": "Now-2029",
      "peak": null,
-     "jakeNote": "The next lot of a repeat favorite. Lot 19 never let me down, so I stocked up on this one."
+     "jakeScore": "93-95",
+     "jakeNote": "Excellent. Smooth but firm, and I'm a big fan of this lot. Kept building in the glass."
     }
    },
    "otherScores": [
     {
      "vintage": "NV (Lot 19)",
      "score": "92-94"
+    },
+    {
+     "vintage": "NV (Lot 20)",
+     "score": "93-95"
     }
    ]
   },
@@ -624,7 +629,8 @@
      "onHand": 1,
      "category": "Steak Saturday",
      "window": "2028-2040",
-     "peak": "2031-2037"
+     "peak": "2031-2037",
+     "flag": "Cellaring for peak, not open yet."
     }
    }
   },
@@ -798,7 +804,8 @@
      "category": "Exploratory",
      "window": "2026-2034",
      "peak": "2028-2032",
-     "jakeNote": "Cab Franc is where I am branching out, and Spring Mountain fruit should give this one real structure. Not opened yet."
+     "jakeScore": "90-92",
+     "jakeNote": "Opened young on a Steak Saturday and it started a little tight, then opened up and kept getting better through the night. Good Spring Mountain bones that need a couple more years."
     }
    }
   }
