@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "rack": {
   "rows": 8,
   "cols": 9,
@@ -61,7 +61,6 @@
    "G1": "spence-studio-cabernet-franc-2023",
    "G2": "spence-studio-cabernet-franc-2023",
    "G3": "sherwin-family-sherwin-estate-cabernet-franc-spring-mountain-2022",
-   "G4": "sherwin-family-sherwin-estate-cabernet-franc-spring-mountain-2022",
    "G5": "amizetta-cabernet-sauvignon-2022",
    "G6": "amizetta-complexity-2022",
    "G7": "amizetta-complexity-2022",
@@ -2077,10 +2076,9 @@
    "color": "red",
    "tags": [],
    "category": "Exploratory",
-   "onHand": 2,
+   "onHand": 1,
    "locations": [
-    "G3",
-    "G4"
+    "G3"
    ],
    "window": "2026-2034",
    "peak": "2028-2032",

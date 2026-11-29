@@ -1,6 +1,6 @@
 {
  "_about": "Guest-safe snapshot of the Notion Wine Library (On Hand > 0). No prices, sources, or working notes. Refresh by re-querying Notion and editing this file, then run tools/build.py.",
- "snapshotDate": "2026-11-28",
+ "snapshotDate": "2026-11-29",
  "wines": {
   "chappellet-napa-cabernet": {
    "producer": "Chappellet",
@@ -793,8 +793,8 @@
    "color": "red",
    "vintages": {
     "2022": {
-     "location": "G3, G4",
-     "onHand": 2,
+     "location": "G3",
+     "onHand": 1,
      "category": "Exploratory",
      "window": "2026-2034",
      "peak": "2028-2032",
