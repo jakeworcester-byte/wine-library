@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "rack": {
   "rows": 8,
   "cols": 9,
@@ -104,10 +104,6 @@
    {
     "id": "joseph-cellars-voyage-2021",
     "n": 2
-   },
-   {
-    "id": "la-rioja-alta-vina-alberdi-reserva-2020-2020",
-    "n": 1
    },
    {
     "id": "domaine-eden-cabernet-sauvignon-2019",
@@ -1958,40 +1954,6 @@
     "critic": null,
     "sourceName": "Retailer listing (Into Wine)",
     "sourceUrl": "https://www.intowine.com/reviews/2023-dakota-shy-cabernet-franc-oakville-ranch-vineyards-usa-california-napa-oakville-wine"
-   }
-  },
-  {
-   "id": "la-rioja-alta-vina-alberdi-reserva-2020-2020",
-   "slug": "la-rioja-alta-vina-alberdi-reserva-2020",
-   "producer": "La Rioja Alta",
-   "name": "Viña Alberdi Reserva",
-   "short": "Alberdi",
-   "vintage": "2020",
-   "region": "Rioja Alta, Spain",
-   "color": "red",
-   "tags": [],
-   "category": "Tuesday Night",
-   "onHand": 1,
-   "locations": [
-    "UP"
-   ],
-   "window": "Now-2028",
-   "peak": null,
-   "jakeScore": "91-93",
-   "jakeNote": "Earthy and leathery with more body than I expected from a Rioja at this level. Great on its own as a sipper, and it held up nicely with red-sauce pizza.",
-   "flag": null,
-   "otherScores": [],
-   "image": null,
-   "imageSource": null,
-   "blend": "100% Tempranillo, Rioja Alta (labeled Crianza in Spain)",
-   "about": "Viña Alberdi is La Rioja Alta's entry to its classic Haro house style, a Tempranillo aged in American oak and often seen as the introduction to the estate.",
-   "web": {
-    "note": "Classic Rioja Alta character, with strawberry, pomegranate and smoky spice over vanilla and coconut from American oak. Tobacco leaf and a savory hint of dill add interest, and fine tannins lead to a long, creamy finish.",
-    "noteVintage": "2020",
-    "critic": "James Suckling",
-    "score": "93",
-    "sourceName": "La Rioja Alta winery notes, with Natalie MacLean",
-    "sourceUrl": "https://www.nataliemaclean.com/wine-reviews/la-rioja-alta-vina-alberdi-reserva-2020/357745"
    }
   },
   {

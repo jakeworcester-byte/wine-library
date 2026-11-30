@@ -1,6 +1,6 @@
 {
  "_about": "Guest-safe snapshot of the Notion Wine Library (On Hand > 0). No prices, sources, or working notes. Refresh by re-querying Notion and editing this file, then run tools/build.py.",
- "snapshotDate": "2026-11-29",
+ "snapshotDate": "2026-11-30",
  "wines": {
   "chappellet-napa-cabernet": {
    "producer": "Chappellet",
@@ -735,24 +735,6 @@
      "peak": "2028-2033",
      "jakeScore": "93-95",
      "jakeNote": "Tasted at the winery in August 2026. One of the two Cab Francs that won me over on that trip."
-    }
-   }
-  },
-  "la-rioja-alta-vina-alberdi-reserva-2020": {
-   "producer": "La Rioja Alta",
-   "name": "Viña Alberdi Reserva",
-   "short": "Alberdi",
-   "region": "Rioja Alta, Spain",
-   "color": "red",
-   "vintages": {
-    "2020": {
-     "location": "UP",
-     "onHand": 1,
-     "category": "Tuesday Night",
-     "window": "Now-2028",
-     "peak": null,
-     "jakeScore": "91-93",
-     "jakeNote": "Earthy and leathery with more body than I expected from a Rioja at this level. Great on its own as a sipper, and it held up nicely with red-sauce pizza."
     }
    }
   },
