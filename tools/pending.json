@@ -1,14 +1,4 @@
 {
- "newWines": [
-  {
-   "slug": "cain-vineyard-winery-cain-five",
-   "notionIds": [
-    "4223eda98b278176a780d3c3bc3f7cc1",
-    "4213eda98b27811896d0fff24eea6d5e"
-   ],
-   "producer": "Cain Vineyard & Winery",
-   "name": "Cain Five"
-  }
- ],
+ "newWines": [],
  "needsGuestNote": []
 }
