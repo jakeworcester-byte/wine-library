@@ -317,7 +317,7 @@
      "jakeNote": "A clear step up from the 2021 (92-94), with a noticeably different profile."
     },
     "2022": {
-     "location": "H5",
+     "location": "G4",
      "onHand": 1,
      "category": "Steak Saturday",
      "window": "2027-2034",
@@ -413,14 +413,14 @@
    "color": "red",
    "vintages": {
     "2017": {
-     "location": "H6",
+     "location": "H5",
      "onHand": 1,
      "category": "Steak Saturday",
      "window": "2026-2032",
      "peak": "2027-2030"
     },
     "2019": {
-     "location": "H7",
+     "location": "H6",
      "onHand": 1,
      "category": "Steak Saturday",
      "window": "2027-2036",
@@ -463,22 +463,6 @@
      "category": "Tuesday Night",
      "window": "2026-2030",
      "peak": "2026-2028"
-    }
-   }
-  },
-  "carmen-gran-reserva-cabernet": {
-   "producer": "Carmen",
-   "name": "Gran Reserva Cabernet Sauvignon",
-   "short": "Carmen",
-   "region": "Maipo Valley, Chile",
-   "color": "red",
-   "vintages": {
-    "2022": {
-     "location": "UP",
-     "onHand": 1,
-     "category": "Tuesday Night",
-     "window": "2026-2031",
-     "peak": "2027-2030"
     }
    }
   },
@@ -588,7 +572,7 @@
    "color": "red",
    "vintages": {
     "2019": {
-     "location": "H8, H9",
+     "location": "UP",
      "onHand": 2,
      "category": "Bridge / Pre-Dinner",
      "window": "2026-2031",
@@ -807,6 +791,29 @@
      "jakeNote": "A vintage Russian River sparkling wine aged three years on the lees, which is rare for California. I picked it up to see if it can stand in for Champagne as my house bubbly."
     }
    }
+  },
+  "cain-vineyard-winery-cain-five": {
+   "producer": "Cain Vineyard & Winery",
+   "name": "Cain Five",
+   "short": "Cain",
+   "region": "Spring Mountain District, Napa Valley",
+   "color": "red",
+   "vintages": {
+    "2013": {
+     "location": "H7, H8, H9",
+     "onHand": 3,
+     "category": "Steak Saturday",
+     "window": "Now-2033",
+     "peak": "2026-2030",
+     "jakeNote": "Picked this up right after the 2017 won me over at dinner. Cain calls 2013 its most structured Five in decades, and I want to see what 13 years has done to it."
+    }
+   },
+   "otherScores": [
+    {
+     "vintage": "2017",
+     "score": "94-96"
+    }
+   ]
   }
  }
 }

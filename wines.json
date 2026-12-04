@@ -61,6 +61,7 @@
    "G1": "spence-studio-cabernet-franc-2023",
    "G2": "spence-studio-cabernet-franc-2023",
    "G3": "sherwin-family-sherwin-estate-cabernet-franc-spring-mountain-2022",
+   "G4": "taplin-terra-9-2022",
    "G5": "amizetta-cabernet-sauvignon-2022",
    "G6": "amizetta-complexity-2022",
    "G7": "amizetta-complexity-2022",
@@ -70,11 +71,11 @@
    "H2": "taplin-terra-9-2019",
    "H3": "taplin-terra-9-2019",
    "H4": "taplin-terra-9-2019",
-   "H5": "taplin-terra-9-2022",
-   "H6": "viader-proprietary-red-2017",
-   "H7": "viader-proprietary-red-2019",
-   "H8": "joseph-cellars-247-cabernet-2019",
-   "H9": "joseph-cellars-247-cabernet-2019"
+   "H5": "viader-proprietary-red-2017",
+   "H6": "viader-proprietary-red-2019",
+   "H7": "cain-vineyard-winery-cain-five-2013",
+   "H8": "cain-vineyard-winery-cain-five-2013",
+   "H9": "cain-vineyard-winery-cain-five-2013"
   },
   "upstairs": [
    {
@@ -90,10 +91,6 @@
     "n": 1
    },
    {
-    "id": "carmen-gran-reserva-cabernet-2022",
-    "n": 1
-   },
-   {
     "id": "phifer-pavitt-xroads-2022",
     "n": 2
    },
@@ -103,6 +100,10 @@
    },
    {
     "id": "joseph-cellars-voyage-2021",
+    "n": 2
+   },
+   {
+    "id": "joseph-cellars-247-cabernet-2019",
     "n": 2
    },
    {
@@ -1044,7 +1045,7 @@
    "category": "Steak Saturday",
    "onHand": 1,
    "locations": [
-    "H5"
+    "G4"
    ],
    "window": "2027-2034",
    "peak": "2029-2032",
@@ -1277,7 +1278,7 @@
    "category": "Steak Saturday",
    "onHand": 1,
    "locations": [
-    "H6"
+    "H5"
    ],
    "window": "2026-2032",
    "peak": "2027-2030",
@@ -1319,7 +1320,7 @@
    "category": "Steak Saturday",
    "onHand": 1,
    "locations": [
-    "H7"
+    "H6"
    ],
    "window": "2027-2036",
    "peak": "2029-2034",
@@ -1416,42 +1417,6 @@
     "critic": null,
     "sourceName": "Total Wine product description and Wine Enthusiast review (Matt Kettmann, 2021 Cellar Reserve)",
     "sourceUrl": "https://www.wineenthusiast.com/buying-guide/hall-ranch-2021-cellar-reserve-cabernet-sauvignon-paso-robles/"
-   }
-  },
-  {
-   "id": "carmen-gran-reserva-cabernet-2022",
-   "slug": "carmen-gran-reserva-cabernet",
-   "producer": "Carmen",
-   "name": "Gran Reserva Cabernet Sauvignon",
-   "short": "Carmen",
-   "vintage": "2022",
-   "region": "Maipo Valley, Chile",
-   "color": "red",
-   "tags": [],
-   "category": "Tuesday Night",
-   "onHand": 1,
-   "locations": [
-    "UP"
-   ],
-   "window": "2026-2031",
-   "peak": "2027-2030",
-   "jakeScore": null,
-   "jakeNote": null,
-   "flag": null,
-   "otherScores": [],
-   "image": "images/web/carmen-gran-reserva-cabernet.webp",
-   "imageSource": "https://www.carmen.com/wp-content/uploads/2020/08/gr-cs.png",
-   "blend": "100% Cabernet Sauvignon from estate vineyards at Alto Jahuel, Alto Maipo; 14 months in French oak",
-   "about": "Viña Carmen, founded in 1850 and often called Chile's oldest wine brand, grows its Gran Reserva Cabernet on the Andean foothill slopes of Alto Jahuel in the Alto Maipo.",
-   "web": {
-    "note": "A full bodied, classic Maipo Cabernet with dark plum, cassis and licorice, plus a savory streak of boldo and cracked pepper. Bitter chocolate and a touch of tar build through the middle, and firm, dusty tannins give it real grip, so a short decant helps.",
-    "noteVintage": "2022",
-    "critic": {
-     "critic": "Gismondi on Wine",
-     "score": "87"
-    },
-    "sourceName": "Gismondi on Wine",
-    "sourceUrl": "https://gismondionwine.com/tasting-notes/202504/carmen-gran-reserva-cabernet-sauvignon-2022/?note=42846"
    }
   },
   {
@@ -1660,8 +1625,7 @@
    "category": "Bridge / Pre-Dinner",
    "onHand": 2,
    "locations": [
-    "H8",
-    "H9"
+    "UP"
    ],
    "window": "2026-2031",
    "peak": "2026-2029",
@@ -2082,6 +2046,40 @@
     "sourceName": "Wine.com listing with Decanter score, The Yount Room",
     "sourceUrl": "https://www.wine.com/product/sinnet-russian-river-cuvee-brut-2021/4124575"
    }
+  },
+  {
+   "id": "cain-vineyard-winery-cain-five-2013",
+   "slug": "cain-vineyard-winery-cain-five",
+   "producer": "Cain Vineyard & Winery",
+   "name": "Cain Five",
+   "short": "Cain",
+   "vintage": "2013",
+   "region": "Spring Mountain District, Napa Valley",
+   "color": "red",
+   "tags": [],
+   "category": "Steak Saturday",
+   "onHand": 3,
+   "locations": [
+    "H7",
+    "H8",
+    "H9"
+   ],
+   "window": "Now-2033",
+   "peak": "2026-2030",
+   "jakeScore": null,
+   "jakeNote": "Picked this up right after the 2017 won me over at dinner. Cain calls 2013 its most structured Five in decades, and I want to see what 13 years has done to it.",
+   "flag": null,
+   "otherScores": [
+    {
+     "vintage": "2017",
+     "score": "94-96"
+    }
+   ],
+   "image": null,
+   "imageSource": null,
+   "blend": null,
+   "about": null,
+   "web": null
   }
  ]
 }

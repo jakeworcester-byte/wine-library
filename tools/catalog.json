@@ -384,6 +384,14 @@
    "short": "Sinnet Brut",
    "region": "Russian River Valley, Sonoma",
    "color": "white"
+  },
+  "cain-vineyard-winery-cain-five": {
+   "producer": "Cain Vineyard & Winery",
+   "name": "Cain Five",
+   "short": "Cain",
+   "region": "Spring Mountain District, Napa Valley",
+   "color": "red",
+   "provisional": true
   }
  },
  "rows": {
@@ -614,6 +622,12 @@
   },
   "42b3eda98b2781aebf99e317072e5be5": {
    "slug": "sinnet-cuvee-russian-river-valley-brut"
+  },
+  "4223eda98b278176a780d3c3bc3f7cc1": {
+   "slug": "cain-vineyard-winery-cain-five"
+  },
+  "4213eda98b27811896d0fff24eea6d5e": {
+   "slug": "cain-vineyard-winery-cain-five"
   }
  },
  "palate": {

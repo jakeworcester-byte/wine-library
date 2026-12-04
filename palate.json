@@ -767,18 +767,6 @@
   {
    "producer": "Cain Vineyard & Winery",
    "name": "Cain Five",
-   "vintage": "2013",
-   "region": "Spring Mountain District, Napa Valley",
-   "role": "Steak Saturday",
-   "score": null,
-   "tried": true,
-   "onList": false,
-   "verdict": "depends",
-   "take": "Picked this up right after the 2017 won me over at dinner. Cain calls 2013 its most structured Five in decades, and I want to see what 13 years has done to it."
-  },
-  {
-   "producer": "Cain Vineyard & Winery",
-   "name": "Cain Five",
    "vintage": "2017",
    "region": "Spring Mountain District, Napa Valley",
    "role": "Steak Saturday",
@@ -788,6 +776,18 @@
    "verdict": "buy again",
    "take": "Had this with steak at Pierpont's. Firm and earthy with leather and real age showing, old-school Spring Mountain at its best. Kept building in the glass.",
    "pairing": "Steak"
+  },
+  {
+   "producer": "Carmen",
+   "name": "Gran Reserva Cabernet Sauvignon",
+   "vintage": "2022",
+   "region": "Maipo Valley, Chile",
+   "role": "Tuesday Night",
+   "score": "85-87",
+   "tried": true,
+   "onList": false,
+   "verdict": "not for me",
+   "take": "A solid weeknight Cab from Chile with some structure, though a bit narrow through the middle. It got better as the bottle went on, and the last glass was the best."
   },
   {
    "producer": "Château La Rose de Vitrac",
