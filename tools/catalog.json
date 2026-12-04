@@ -381,10 +381,9 @@
   "sinnet-cuvee-russian-river-valley-brut": {
    "producer": "Sinnet Cuvée",
    "name": "Russian River Valley Brut",
-   "short": "Sinnet",
+   "short": "Sinnet Brut",
    "region": "Russian River Valley, Sonoma",
-   "color": "white",
-   "provisional": true
+   "color": "white"
   }
  },
  "rows": {

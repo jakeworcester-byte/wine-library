@@ -557,5 +557,23 @@
     "sourceUrl": "https://sherwinfamilyvineyards.com/product/detail/2025-rose/"
    }
   }
+ },
+ "sinnet-cuvee-russian-river-valley-brut": {
+  "image": null,
+  "imageSource": null,
+  "blend": "55% Chardonnay, 45% Pinot Noir, traditional method, Russian River Valley",
+  "about": "Sinnet Cuvée is a Russian River Valley sparkling house making traditional-method wines from Chardonnay and Pinot Noir.",
+  "vintages": {
+   "2021": {
+    "note": "Fresh and energetic, with lemon meringue, baked apple and plum on the nose, plus a savory edge of toasted brioche and crushed oyster shell. The palate adds cherry, blood orange peel and ginger over a smoky, mineral finish.",
+    "noteVintage": "2021",
+    "critic": {
+     "critic": "Decanter",
+     "score": "92"
+    },
+    "sourceName": "Wine.com listing with Decanter score, The Yount Room",
+    "sourceUrl": "https://www.wine.com/product/sinnet-russian-river-cuvee-brut-2021/4124575"
+   }
+  }
  }
 }
