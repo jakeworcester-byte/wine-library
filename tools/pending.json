@@ -1,4 +1,13 @@
 {
- "newWines": [],
+ "newWines": [
+  {
+   "slug": "sinnet-cuvee-russian-river-valley-brut",
+   "notionIds": [
+    "42b3eda98b2781aebf99e317072e5be5"
+   ],
+   "producer": "Sinnet Cuvée",
+   "name": "Russian River Valley Brut"
+  }
+ ],
  "needsGuestNote": []
 }

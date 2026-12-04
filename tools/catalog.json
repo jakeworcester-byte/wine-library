@@ -377,6 +377,14 @@
    "short": "Sherwin CF",
    "region": "Spring Mountain District, Napa Valley",
    "color": "red"
+  },
+  "sinnet-cuvee-russian-river-valley-brut": {
+   "producer": "Sinnet Cuvée",
+   "name": "Russian River Valley Brut",
+   "short": "Sinnet",
+   "region": "Russian River Valley, Sonoma",
+   "color": "white",
+   "provisional": true
   }
  },
  "rows": {
@@ -604,6 +612,9 @@
   },
   "4203eda98b2781bb9c6dd5a785034845": {
    "slug": "taplin-cabernet"
+  },
+  "42b3eda98b2781aebf99e317072e5be5": {
+   "slug": "sinnet-cuvee-russian-river-valley-brut"
   }
  },
  "palate": {
