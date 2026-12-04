@@ -575,5 +575,20 @@
     "sourceUrl": "https://www.wine.com/product/sinnet-russian-river-cuvee-brut-2021/4124575"
    }
   }
+ },
+ "cain-vineyard-winery-cain-five": {
+  "image": null,
+  "imageSource": null,
+  "blend": "Cabernet Sauvignon, Cabernet Franc, Merlot, Malbec and Petit Verdot, Spring Mountain District",
+  "about": "Cain Five is the flagship Bordeaux-style blend from Cain Vineyard, grown on the high slopes of Spring Mountain in the Napa Valley.",
+  "vintages": {
+   "2013": {
+    "note": "A dense, structured vintage that smells of blackberry, damp earth, fennel seed and cigar tobacco, with a savory, forest-floor edge from the mountain vineyard. The palate is firm but refined, with tannins that point toward long aging.",
+    "noteVintage": "2013",
+    "critic": null,
+    "sourceName": "Cain Vineyard winery notes, with Decanter review",
+    "sourceUrl": "https://www.wine.com/product/cain-five-2013/327522"
+   }
+  }
  }
 }
