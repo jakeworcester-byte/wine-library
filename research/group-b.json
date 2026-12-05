@@ -80,7 +80,7 @@
   "blend": "100% estate-grown Cabernet Franc, made in very small lots",
   "about": "Taplin planted a small block of Cabernet Franc on its St. Helena estate about a decade ago and first bottled it in 2019; the 2021 was a tiny, club-only release from those first vines.",
   "vintages": {
-   "2021": {
+   "2022": {
     "note": "A savory, herb-driven Cabernet Franc with aromas of roasted pepper, tobacco, cedar and dried herbs over dark plum and blackberry, touched with mocha. The palate is rounder and fruitier, with blackberry, black cherry and mulberry alongside dark chocolate and coffee, framed by ripe, softened tannins that make it easy to enjoy.",
     "noteVintage": "2022",
     "critic": null,
@@ -143,6 +143,14 @@
     "critic": null,
     "sourceName": "Sherwin Family Vineyards, Cellar Scraps #19 product page",
     "sourceUrl": "https://www.sherwinfamilyvineyards.com/product/detail/cellar-scraps--19/"
+   },
+   "NV (Lot 20)": {
+    "note": "Lot 20 leans on Cabernet Sauvignon for bright fruit and structure, with Merlot adding polish and Petite Sirah adding color and backbone. Expect generous red fruit and a rustic touch of leather, with a rounded, textured finish from two to three years in mostly new French oak. Drinks well now, with room to age.",
+    "noteVintage": "Lot 20",
+    "critic": null,
+    "sourceName": "Sherwin Family Vineyards, Cellar Scraps #20 product page",
+    "sourceUrl": "https://www.sherwinfamilyvineyards.com/product/detail/cellar-scraps--20/",
+    "blend": "Cabernet Sauvignon, Merlot and Petite Sirah, non-vintage; 23 to 36 months in French oak, about 70% new"
    }
   }
  }
