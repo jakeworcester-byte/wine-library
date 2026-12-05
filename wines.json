@@ -726,9 +726,16 @@
    "otherScores": [],
    "image": "images/web/sherwin-cellar-scraps.webp",
    "imageSource": "https://www.vivino.com/en/sherwin-family-vineyards-cellar-scraps-platinum-reserve/w/5937987",
-   "blend": "Cabernet Sauvignon, Petite Sirah, Cabernet Franc and Merlot from Spring Mountain and Calistoga; mostly 2023 with some 2022",
+   "blend": "Cabernet Sauvignon, Merlot and Petite Sirah, non-vintage; 23 to 36 months in French oak, about 70% new",
    "about": "Cellar Scraps began as a home for small lots left over from Sherwin's estate wines and has grown into their most popular bottling, a numbered multi-vintage blend with a loyal following of self-described Cellar Scrappers.",
-   "web": null
+   "web": {
+    "note": "Lot 20 leans on Cabernet Sauvignon for bright fruit and structure, with Merlot adding polish and Petite Sirah adding color and backbone. Expect generous red fruit and a rustic touch of leather, with a rounded, textured finish from two to three years in mostly new French oak. Drinks well now, with room to age.",
+    "noteVintage": "Lot 20",
+    "critic": null,
+    "sourceName": "Sherwin Family Vineyards, Cellar Scraps #20 product page",
+    "sourceUrl": "https://www.sherwinfamilyvineyards.com/product/detail/cellar-scraps--20/",
+    "blend": "Cabernet Sauvignon, Merlot and Petite Sirah, non-vintage; 23 to 36 months in French oak, about 70% new"
+   }
   },
   {
    "id": "sherwin-estate-cabernet-2021",
@@ -1146,7 +1153,13 @@
    "imageSource": "https://taplincellars.com/product/2023-taplin-cabernet-franc/",
    "blend": "100% estate-grown Cabernet Franc, made in very small lots",
    "about": "Taplin planted a small block of Cabernet Franc on its St. Helena estate about a decade ago and first bottled it in 2019; the 2021 was a tiny, club-only release from those first vines.",
-   "web": null
+   "web": {
+    "note": "A savory, herb-driven Cabernet Franc with aromas of roasted pepper, tobacco, cedar and dried herbs over dark plum and blackberry, touched with mocha. The palate is rounder and fruitier, with blackberry, black cherry and mulberry alongside dark chocolate and coffee, framed by ripe, softened tannins that make it easy to enjoy.",
+    "noteVintage": "2022",
+    "critic": null,
+    "sourceName": "The Napa Wine Project (review of the 2022 Taplin Cabernet Franc)",
+    "sourceUrl": "https://www.napawineproject.com/taplin-cellars/"
+   }
   },
   {
    "id": "taplin-sauvignon-blanc-2025",
