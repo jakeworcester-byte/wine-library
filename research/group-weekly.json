@@ -423,8 +423,8 @@
   }
  },
  "dakota-shy-atlas-cabernet-sauvignon": {
-  "image": null,
-  "imageSource": null,
+  "image": "images/dakota-shy-atlas-cabernet-sauvignon.png",
+  "imageSource": "https://www.dakotashywine.com/wp-content/uploads/2024/08/nv-dakota-shy-atlas-napa-valley-cabernet-sauvignon.png",
   "blend": "Cabernet Sauvignon from a hillside site in Calistoga, Napa Valley",
   "about": "Atlas is Dakota Shy's hillside Cabernet from Calistoga, made by a producer whose home base sits at the foot of Pritchard Hill.",
   "vintages": {
@@ -441,8 +441,8 @@
   }
  },
  "dakota-shy-switchback-ridge-cabernet-sauvignon": {
-  "image": null,
-  "imageSource": null,
+  "image": "images/dakota-shy-switchback-ridge-cabernet-sauvignon.png",
+  "imageSource": "https://www.dakotashywine.com/wp-content/uploads/2024/08/nv-dakota-shy-switchback-ridge-vineyard-cabernet.png",
   "blend": "100% Cabernet Sauvignon, Peterson Family Vineyard, Calistoga",
   "about": "Dakota Shy's single-vineyard Cabernet from the Peterson Family Vineyard in Calistoga, the same site behind the Switchback Ridge label.",
   "vintages": {
@@ -517,7 +517,8 @@
   }
  },
  "domaine-eden-cabernet-sauvignon": {
-  "image": null,
+  "image": "images/domaine-eden-cabernet-sauvignon.png",
+  "imageSource": "https://www.mounteden.com/wp-content/uploads/2014/02/Domaine-Eden-Cab-Sauv-2011_0389-1.png",
   "blend": "Predominantly Cabernet Sauvignon, Santa Cruz Mountains",
   "about": "Domaine Eden is the second label of Mount Eden Vineyards in the Santa Cruz Mountains, made mostly from estate and neighboring mountain-grown Cabernet.",
   "vintages": {
@@ -545,7 +546,8 @@
   }
  },
  "sherwin-family-sherwin-rose": {
-  "image": null,
+  "image": "images/sherwin-family-sherwin-rose.jpg",
+  "imageSource": "https://s3.amazonaws.com/efcheckout/sherwinfamilyvineyards/products/Sherwin-Family-Vineyards-2025-Rose-product-image-488-large.jpg",
   "blend": "100% Cabernet Sauvignon, Napa Valley",
   "about": "A Cabernet-based rosé from Sherwin Family Vineyards, the small family estate on Spring Mountain, made by Matt Sherwin.",
   "vintages": {
@@ -559,8 +561,8 @@
   }
  },
  "sinnet-cuvee-russian-river-valley-brut": {
-  "image": null,
-  "imageSource": null,
+  "image": "images/sinnet-cuvee-russian-river-valley-brut.png",
+  "imageSource": "https://theyountroom.com/products/sinnet-brut-cuvee-russian-river-vallley-2021-disg-march-2025",
   "blend": "55% Chardonnay, 45% Pinot Noir, traditional method, Russian River Valley",
   "about": "Sinnet Cuvée is a Russian River Valley sparkling house making traditional-method wines from Chardonnay and Pinot Noir.",
   "vintages": {
@@ -591,5 +593,12 @@
     "blend": "51% Cabernet Sauvignon, 22% Merlot, 14% Cabernet Franc, 8% Malbec, 5% Petit Verdot"
    }
   }
+ },
+ "sherwin-family-sherwin-estate-cabernet-franc-spring-mountain": {
+  "image": "images/sherwin-family-sherwin-estate-cabernet-franc-spring-mountain.jpg",
+  "imageSource": "https://s3.amazonaws.com/efcheckout/sherwinfamilyvineyards/products/Sherwin-Family-Vineyards-2022-Estate-Cabernet-Franc-product-image-416-large.jpg",
+  "blend": "Cabernet Franc, Sherwin estate, Spring Mountain District",
+  "about": "A small-lot, single-variety Cabernet Franc from the Sherwin family estate high on Spring Mountain, sold mostly to visitors and club members.",
+  "vintages": {}
  }
 }
