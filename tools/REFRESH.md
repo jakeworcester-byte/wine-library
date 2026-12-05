@@ -107,11 +107,30 @@ bottle.
     `images/<slug>.<ext>`, confirm it is a real image at least 300px tall, and LOOK
     at it with the Read tool before using it. If unsure it is the right wine, set
     `image` to null (the site keeps the placeholder) and flag it.
+    The network here is open, so a failed download means a wrong URL or a site
+    that blocks bots, not a blocked network. Work through these in order and stop
+    at the first good shot:
+    1. Find the winery's real domain with WebSearch; never guess it (Cain's is
+       cainfive.com, not cainvineyard.com).
+    2. Winery site: open its wine or shop page with WebFetch and ask for the
+       bottle image URLs. On a WordPress site, also try
+       `https://<domain>/wp-json/wp/v2/media?search=<wine name>&per_page=100`
+       and read each `source_url`.
+    3. Vivino: WebSearch `vivino <producer> <wine>`, open the wine page, and take
+       the bottle image (`images.vivino.com/thumbs/<hash>_pb_x960.png`).
+    4. Retailers or review sites (Tastings.com, K&L, Total Wine and the like).
+       Skip wine.com: it blocks automated downloads.
+    Set `image` to null only after all four steps fail. Then report the URLs you
+    tried and what each returned.
   - **Tasting note per vintage:** winery tech sheet first, then reputable critics
     or retailers. Write 2 to 3 sentences (35 to 60 words) in your own words; never
     copy text verbatim. Record `noteVintage` (the vintage the note describes), a
     critic score only if confirmed (`{"critic": "...", "score": "..."}`), blend,
-    `sourceName`, `sourceUrl`, plus a one-sentence `about` for the wine.
+    `sourceName`, `sourceUrl`, plus a one-sentence `about` for the wine. Write
+    the note only from a page you actually opened (WebFetch or curl), never from
+    search snippets alone, and make `sourceUrl` that page. Winery factsheet PDFs
+    are often at `/wp-content/uploads/` and show up in the WordPress media search
+    above.
 - New vintages of known wines also need a tasting note: run `python tools/build.py`
   and research every `! no web note` it prints for a vintage added since last week.
 
