@@ -577,17 +577,18 @@
   }
  },
  "cain-vineyard-winery-cain-five": {
-  "image": null,
-  "imageSource": null,
+  "image": "images/cain-vineyard-winery-cain-five.jpg",
+  "imageSource": "https://www.cainfive.com/wp-content/uploads/2023/04/2009-Cain-Five-bottle.jpg",
   "blend": "Cabernet Sauvignon, Cabernet Franc, Merlot, Malbec and Petit Verdot, Spring Mountain District",
   "about": "Cain Five is the flagship Bordeaux-style blend from Cain Vineyard, grown on the high slopes of Spring Mountain in the Napa Valley.",
   "vintages": {
    "2013": {
-    "note": "A dense, structured vintage that smells of blackberry, damp earth, fennel seed and cigar tobacco, with a savory, forest-floor edge from the mountain vineyard. The palate is firm but refined, with tannins that point toward long aging.",
+    "note": "Cain calls the 2013 its most dense and structured Five since 1994, the product of an unusually dry year. The nose leans to forest floor, wild herbs and a hint of the estate's signature earthy, animal funk, over a deep, warm and generous palate. Decant it now or cellar it for twenty years.",
     "noteVintage": "2013",
     "critic": null,
-    "sourceName": "Cain Vineyard winery notes, with Decanter review",
-    "sourceUrl": "https://www.wine.com/product/cain-five-2013/327522"
+    "sourceName": "Cain Vineyard 2013 Cain Five factsheet",
+    "sourceUrl": "https://www.cainfive.com/wp-content/uploads/2021/08/2013_Cain_Five_Factsheet.pdf",
+    "blend": "51% Cabernet Sauvignon, 22% Merlot, 14% Cabernet Franc, 8% Malbec, 5% Petit Verdot"
    }
   }
  }
