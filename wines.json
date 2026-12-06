@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "rack": {
   "rows": 8,
   "cols": 9,
@@ -41,7 +41,6 @@
    "D8": "viader-black-label-2022",
    "D9": "chappellet-napa-cabernet-2022",
    "E1": "oshaughnessy-howell-mountain-2017",
-   "E2": "oshaughnessy-howell-mountain-2018",
    "E3": "oshaughnessy-howell-mountain-2018",
    "E4": "dakota-shy-switchback-ridge-cabernet-sauvignon-2023",
    "E5": "dakota-shy-switchback-ridge-cabernet-sauvignon-2023",
@@ -73,7 +72,6 @@
    "H4": "taplin-terra-9-2019",
    "H5": "viader-proprietary-red-2017",
    "H6": "viader-proprietary-red-2019",
-   "H7": "cain-vineyard-winery-cain-five-2013",
    "H8": "cain-vineyard-winery-cain-five-2013",
    "H9": "cain-vineyard-winery-cain-five-2013"
   },
@@ -328,26 +326,16 @@
    "color": "red",
    "tags": [],
    "category": "Special Occasion",
-   "onHand": 2,
+   "onHand": 1,
    "locations": [
-    "E2",
     "E3"
    ],
    "window": "2026-2038",
    "peak": "2028-2035",
-   "jakeScore": null,
-   "jakeNote": null,
-   "flag": null,
-   "otherScores": [
-    {
-     "vintage": "2017",
-     "score": "98-100"
-    },
-    {
-     "vintage": "2023",
-     "score": "96-98"
-    }
-   ],
+   "jakeScore": "95-97",
+   "jakeNote": "Phenomenal with a prime ribeye, even a couple of years before it hits its stride.",
+   "flag": "Saved for a side-by-side with the 2017",
+   "otherScores": [],
    "image": "images/web/oshaughnessy-howell-mountain.webp",
    "imageSource": "https://www.skurnik.com/sku/cabernet-sauvignon-howell-mountain-oshaughnessy-3-2-3-2-2-3-2-2-2-2/",
    "blend": "82% Cabernet Sauvignon, 5% Malbec, 4% Merlot, 3% Petit Verdot, 2% St. Macaire, 2% Carmenere, 2% Cabernet Franc",
@@ -387,6 +375,10 @@
     {
      "vintage": "2017",
      "score": "98-100"
+    },
+    {
+     "vintage": "2018",
+     "score": "95-97"
     },
     {
      "vintage": "2023",
@@ -2071,23 +2063,17 @@
    "color": "red",
    "tags": [],
    "category": "Steak Saturday",
-   "onHand": 3,
+   "onHand": 2,
    "locations": [
-    "H7",
     "H8",
     "H9"
    ],
    "window": "Now-2033",
    "peak": "2026-2030",
-   "jakeScore": null,
-   "jakeNote": "Picked this up right after the 2017 won me over at dinner. Cain calls 2013 its most structured Five in decades, and I want to see what 13 years has done to it.",
+   "jakeScore": "91-93",
+   "jakeNote": "Reserved at first, maybe too much, but it opened up and built as the night went on. Did well as the opening bottle before the steak.",
    "flag": null,
-   "otherScores": [
-    {
-     "vintage": "2017",
-     "score": "94-96"
-    }
-   ],
+   "otherScores": [],
    "image": "images/web/cain-vineyard-winery-cain-five.webp",
    "imageSource": "https://www.cainfive.com/wp-content/uploads/2023/04/2009-Cain-Five-bottle.jpg",
    "blend": "51% Cabernet Sauvignon, 22% Merlot, 14% Cabernet Franc, 8% Malbec, 5% Petit Verdot",

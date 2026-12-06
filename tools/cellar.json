@@ -1,6 +1,6 @@
 {
  "_about": "Guest-safe snapshot of the Notion Wine Library (On Hand > 0). No prices, sources, or working notes. Refresh by re-querying Notion and editing this file, then run tools/build.py.",
- "snapshotDate": "2026-12-04",
+ "snapshotDate": "2026-12-06",
  "wines": {
   "chappellet-napa-cabernet": {
    "producer": "Chappellet",
@@ -92,11 +92,14 @@
      "jakeNote": "The gold standard. Depth and authority, and the reference point for my entire scoring scale. Kept building in the glass."
     },
     "2018": {
-     "location": "E2, E3",
-     "onHand": 2,
+     "location": "E3",
+     "onHand": 1,
      "category": "Special Occasion",
      "window": "2026-2038",
-     "peak": "2028-2035"
+     "peak": "2028-2035",
+     "jakeScore": "95-97",
+     "jakeNote": "Phenomenal with a prime ribeye, even a couple of years before it hits its stride.",
+     "flag": "Saved for a side-by-side with the 2017"
     },
     "2022": {
      "location": "A1, A2, A3",
@@ -119,6 +122,10 @@
     {
      "vintage": "2017",
      "score": "98-100"
+    },
+    {
+     "vintage": "2018",
+     "score": "95-97"
     },
     {
      "vintage": "2023",
@@ -800,15 +807,20 @@
    "color": "red",
    "vintages": {
     "2013": {
-     "location": "H7, H8, H9",
-     "onHand": 3,
+     "location": "H8, H9",
+     "onHand": 2,
      "category": "Steak Saturday",
      "window": "Now-2033",
      "peak": "2026-2030",
-     "jakeNote": "Picked this up right after the 2017 won me over at dinner. Cain calls 2013 its most structured Five in decades, and I want to see what 13 years has done to it."
+     "jakeScore": "91-93",
+     "jakeNote": "Reserved at first, maybe too much, but it opened up and built as the night went on. Did well as the opening bottle before the steak."
     }
    },
    "otherScores": [
+    {
+     "vintage": "2013",
+     "score": "91-93"
+    },
     {
      "vintage": "2017",
      "score": "94-96"
