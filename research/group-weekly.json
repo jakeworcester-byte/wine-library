@@ -283,7 +283,15 @@
   "imageSource": "Jake's photo of the bottle in hand, Oct 2026",
   "blend": "Cabernet Franc",
   "about": "Studio is Spence's smaller-lot label, mostly for club members, alongside the Howell Mountain estate Cabernet and the top Atelier bottling.",
-  "vintages": {}
+  "vintages": {
+   "2023": {
+    "note": "Fruit and flowers rather than the herbal side Cabernet Franc often shows. Rose petal, lilac, raspberry, red cherry and sweet baking spice lead, with a little cedar as it breathes. The palate stays plummy and red-fruited, finishing with toasted vanilla, cocoa and soft tannins. An easy crowd-pleaser that is already drinking well.",
+    "noteVintage": "2023",
+    "critic": null,
+    "sourceName": "The Napa Wine Project",
+    "sourceUrl": "https://www.napawineproject.com/spence-vineyards/"
+   }
+  }
  },
  "spence-studio-sauvignon-blanc": {
   "image": "images/spence-studio-sauvignon-blanc.jpg",
@@ -312,7 +320,15 @@
   "imageSource": "https://www.josephcellars.com/product/2019-247-cabernet-sauvignon-",
   "blend": "Cabernet Sauvignon",
   "about": "Joseph Cellars is a small family winery on Highway 29 at the north end of Calistoga, where its vineyards run up toward Diamond Mountain; 247 is the winery's everyday Calistoga Cabernet.",
-  "vintages": {}
+  "vintages": {
+   "2019": {
+    "note": "Drinkers describe a soft, smooth, fruit-forward Cabernet: blueberry, black cherry and strawberry jam, a little smoke on the nose, then oak and tobacco on a slightly dry finish. Those details come from the 2018. The few early reviews of the 2019 are brief, calling it bold, deep and better than expected.",
+    "noteVintage": "2018",
+    "critic": null,
+    "sourceName": "Vivino drinker reviews",
+    "sourceUrl": "https://www.vivino.com/en/josephine-twohundredfortyseven-cabernet-sauvignon/w/10384027"
+   }
+  }
  },
  "o-shaughnessy-children-s-garden-sauvignon-blanc": {
   "image": "images/o-shaughnessy-children-s-garden-sauvignon-blanc.png",
@@ -598,7 +614,15 @@
   "image": "images/sherwin-family-sherwin-estate-cabernet-franc-spring-mountain.jpg",
   "imageSource": "https://s3.amazonaws.com/efcheckout/sherwinfamilyvineyards/products/Sherwin-Family-Vineyards-2022-Estate-Cabernet-Franc-product-image-416-large.jpg",
   "blend": "Cabernet Franc, Sherwin estate, Spring Mountain District",
-  "about": "A small-lot, single-variety Cabernet Franc from the Sherwin family estate high on Spring Mountain, sold mostly to visitors and club members.",
-  "vintages": {}
+  "about": "The Cabernet Franc from the Sherwin family's estate on Spring Mountain, where the grape shares about an acre with Merlot and Cabernet Sauvignon fills the other 15 or so.",
+  "vintages": {
+   "2022": {
+    "note": "Cherry, vanilla and baking spice on the nose, then cherry, blackberry and a touch of bell pepper on the palate, with plenty of oak and some noticeable warmth from the alcohol. This comes from a single drinker's review, since no published critic review has turned up for this bottling.",
+    "noteVintage": "2022",
+    "critic": null,
+    "sourceName": "a Vivino drinker review",
+    "sourceUrl": "https://www.vivino.com/en/sherwin-family-vineyards-estate-cabernet-franc/w/7745221"
+   }
+  }
  }
 }
